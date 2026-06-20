@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Feed | CodeCrafters Agency</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar" style="position: static;">
+    <div class="nav-container">
+      <a href="https://GIRIJA-alt-2705.github.io/Agency-Portfolio/" class="nav-logo">
+        <div class="logo-icon"><span class="logo-bracket">&lt;</span>CC<span class="logo-bracket">/&gt;</span></div>
+        <span class="logo-text">CodeCrafters</span>
+      </a>
+      <a href="https://GIRIJA-alt-2705.github.io/Agency-Portfolio/#projects" class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;">← Back to Portfolio</a>
+    </div>
+  </nav>
+
+  <main class="news-container">
+    <div class="news-header">
+      <h1>Latest News Feed</h1>
+      <p>Stay updated with live API integration.</p>
+    </div>
+
+    <div class="news-controls">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" placeholder="Search news...">
+      </div>
+      
+      <div class="category-filters" id="category-filters">
+        <button class="filter-btn active" data-category="general">General</button>
+        <button class="filter-btn" data-category="technology">Technology</button>
+        <button class="filter-btn" data-category="business">Business</button>
+        <button class="filter-btn" data-category="entertainment">Entertainment</button>
+        <button class="filter-btn" data-category="health">Health</button>
+      </div>
+    </div>
+
+    <!-- Error State -->
+    <div id="error-state" class="state-container" style="display: none;">
+      <span class="state-icon">⚠️</span>
+      <h3 id="error-message">Failed to load news.</h3>
+      <button id="retry-btn" class="btn btn-primary">Retry</button>
+    </div>
+
+    <!-- Empty State -->
+    <div id="empty-state" class="state-container" style="display: none;">
+      <span class="state-icon">📰</span>
+      <h3>No articles found</h3>
+      <p>Try adjusting your search or category.</p>
+    </div>
+
+    <!-- Loading State -->
+    <div id="loading-state" class="state-container" style="display: none;">
+      <div class="spinner"></div>
+      <p>Fetching latest news...</p>
+    </div>
+
+    <!-- News Grid -->
+    <div id="news-grid" class="news-grid">
+      <!-- Populated by JS -->
+    </div>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
